@@ -13,6 +13,11 @@ version = "3.5"
 profiles = ["EU868-1_0_3.toml"]
 codec = "vicki.js"
 
+[[device.firmware]]
+version = "5.0"
+profiles = ["EU868-1_0_3.toml"]
+codec = "vicki-5.0.js"
+
 [device.metadata]
 product_url = "https://docs.mclimate.eu/mclimate-lorawan-devices/devices/mclimate-vicki-lorawan"
 documentation_url = "https://3940008670-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-McDr-jr9h3qA888r1Yp%2Fuploads%2FIDndmRaKu2Enz7MpIiW1%2FMClimate-Vicki-LoRaWAN-Datasheet.pdf?alt=media&token=eec857d7-2821-4880-b56a-399293c49d72"

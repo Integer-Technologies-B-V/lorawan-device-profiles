@@ -1,0 +1,13 @@
+[device]
+id = "6142c61c-a767-482c-a2ef-bca3136998be"
+name = "CO2 Display"
+description = "MClimate CO2 Display LoRaWAN® is a stand-alone CO2 sensor powered entirely by solar energy using an organic solar panel. The device features a 2.9" e-ink screen, sensor for movement (PIR), temperature and humidity sensor, LUX sensor and NDIR CO2 sensor."
+
+[[device.firmware]]
+version = "1.5"
+profiles = ["EU868-1_0_3.toml"]
+codec = "co2-display.js"
+
+[device.metadata]
+product_url = "https://mclimate.eu/products/mclimate-co2-display-lorawan"
+documentation_url = "https://docs.mclimate.eu/mclimate-lorawan-devices/devices/mclimate-co2-display"

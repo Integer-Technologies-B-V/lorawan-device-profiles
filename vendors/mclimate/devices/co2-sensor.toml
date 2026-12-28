@@ -1,0 +1,13 @@
+[device]
+id = "4024f147-cf6f-49c6-b26c-3cba2ede5c9e"
+name = "CO2 Sensor & Notifier"
+description = "The MClimate CO2 Sensor and Notifier LoRaWAN® is a compact device equipped with an NDIR CO2 sensor to accurately measure the actual indoor CO2 levels."
+
+[[device.firmware]]
+version = "2.4"
+profiles = ["EU868-1_0_3.toml"]
+codec = "co2-sensor.js"
+
+[device.metadata]
+product_url = "https://mclimate.eu/products/mclimate-co2-sensor-notifier-lorawan"
+documentation_url = "https://docs.mclimate.eu/mclimate-lorawan-devices/devices/mclimate-co2-sensor-and-notifier-lorawan"

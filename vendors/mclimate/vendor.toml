@@ -4,5 +4,12 @@ name = "MClimate"
 vendor_id = 824
 ouis = []
 
+devices = [
+    "ht-sensor.toml",
+    "vicki.toml",
+    "co2-sensor.toml",
+    "co2-display.toml"
+]
+
 [vendor.metadata]
 homepage = "https://mclimate.eu"
