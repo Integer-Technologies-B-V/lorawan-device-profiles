@@ -1,12 +1,12 @@
 [vendor]
-  id = "7bc8e6c6-7ed3-41c7-80e9-8f002da83840"
-  name = "Integer Technologies"
-  vendor_id = 749
-  ouis = []
+id = "7bc8e6c6-7ed3-41c7-80e9-8f002da83840"
+name = "Integer Technologies"
+vendor_id = 749
+ouis = []
 
-  devices = [
-    "P1_reader.toml",
-  ]
+devices = [
+  "P1_reader.toml",
+]
 
-  [vendor.metadata]
-    homepage = "https://integer.energy/"
+[vendor.metadata]
+homepage = "https://integer.energy/"
