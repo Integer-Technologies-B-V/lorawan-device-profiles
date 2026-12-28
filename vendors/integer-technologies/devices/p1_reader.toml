@@ -1,0 +1,9 @@
+[device]
+id = "88c0f14a-37b6-4730-a4b6-0ed60ea93d40"
+name = "P1 Reader"
+description = "Read P1 smart meter data"
+
+[[device.firmware]]
+version = "0.1.0"
+profiles = ["EU868_1_0_3_A.toml"]
+codec = "p1_reader.js"
